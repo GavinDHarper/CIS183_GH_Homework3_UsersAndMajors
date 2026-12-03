@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AddMajor">
+
+    <TextView
+        android:id="@+id/tv_v_title_Majors"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:layout_marginEnd="1dp"
+        android:layout_marginBottom="489dp"
+        android:text="Add A Major"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toTopOf="@+id/btn_v_Back_Majors"
+        app:layout_constraintEnd_toEndOf="@+id/tv_v_ExistsError_Majors"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btn_v_Back_Majors"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="79dp"
+        android:text="Back"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/btn_v_AddMajor_Majors"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_title_Majors" />
+
+    <Button
+        android:id="@+id/btn_v_AddMajor_Majors"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="115dp"
+        android:layout_marginBottom="79dp"
+        android:text="Add"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btn_v_Back_Majors"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/et_v_ClassName_Majors" />
+
+    <TextView
+        android:id="@+id/tv_v_Prefix_Majors"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="1dp"
+        android:layout_marginBottom="94dp"
+        android:text="Prefix"
+        android:textSize="25sp"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_ClassName_Majors"
+        app:layout_constraintEnd_toStartOf="@+id/tv_v_title_Majors"
+        app:layout_constraintStart_toStartOf="@+id/tv_v_ClassName_Majors"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_Error_Majors" />
+
+    <EditText
+        android:id="@+id/et_v_Prefix_Majors"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="33dp"
+        android:ems="10"
+        android:hint="CIS, MTH, ect..."
+        android:inputType="text"
+        app:layout_constraintStart_toStartOf="@+id/tv_v_Prefix_Majors"
+        app:layout_constraintTop_toTopOf="@+id/tv_v_Prefix_Majors" />
+
+    <TextView
+        android:id="@+id/tv_v_ClassName_Majors"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="48dp"
+        android:text="Class Name"
+        android:textSize="25sp"
+        app:layout_constraintBottom_toTopOf="@+id/et_v_ClassName_Majors"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_Prefix_Majors" />
+
+    <EditText
+        android:id="@+id/et_v_ClassName_Majors"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="214dp"
+        android:ems="10"
+        android:hint="Geology, Statistics, ect..."
+        android:inputType="text"
+        app:layout_constraintBottom_toTopOf="@+id/btn_v_AddMajor_Majors"
+        app:layout_constraintStart_toStartOf="@+id/tv_v_ClassName_Majors"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_ClassName_Majors" />
+
+    <TextView
+        android:id="@+id/tv_v_Error_Majors"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="49dp"
+        android:text="FILL INTO ALL FIELDS"
+        android:textColor="#FF0000"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_Prefix_Majors"
+        app:layout_constraintEnd_toEndOf="@+id/tv_v_title_Majors"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_title_Majors" />
+
+    <TextView
+        android:id="@+id/tv_v_ExistsError_Majors"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="THIS STUDY ALREADY EXISTS"
+        android:textColor="#FF0000"
+        android:visibility="invisible"
+        app:layout_constraintBaseline_toBaselineOf="@+id/tv_v_Error_Majors"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

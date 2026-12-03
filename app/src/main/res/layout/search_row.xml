@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Username"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+    <TextView android:id="@+id/tv_v_username_search"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="20sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="First name"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+    <TextView android:id="@+id/tv_v_fname_search"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="20sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Last name"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+    <TextView android:id="@+id/tv_v_lname_search"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="20sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Email"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+    <TextView android:id="@+id/tv_v_email_search"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="20sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Age"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+    <TextView android:id="@+id/tv_v_age_search"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="20sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="GPA"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+    <TextView android:id="@+id/tv_v_gpa_search"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="20sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Major"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+    <TextView android:id="@+id/tv_v_major_search"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="20sp" />
+
+</LinearLayout>
